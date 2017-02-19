@@ -1,1 +1,1 @@
-Welcome to the e6118 wiki!
++ "Generally, machines with an Intel VT-x feature set that includes Extended Page Tables (EPT) and Unrestricted Mode are supported. You can determine the availability of Hypervisor APIs on a particular machine at runtime with the sysctl(8) command, passing kern.hv_support as an argument." (https://developer.apple.com/reference/hypervisor)
